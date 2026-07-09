@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/fashionGit.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+    <!-- Box icon Linl -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer"
+    />
+
+
+</head>
+
+<body>
+    <div class="  w-100 position-absolute">
+        <div class="d-flex justify-content-center">
+            <div class="toast  align-items-center justify-content-center text-white bg-dark border-0 " role="alert" aria-live="assertive" aria-atomic="true" id="alertAddCart">
+                <div class="d-flex">
+                    <div class="toast-body">
+                        This item has been added to your cart.
+                    </div>
+                    <button class="btn  "><a href="view-cart.html"><i class='bx bx-shopping-bag'></i></a></button>
+                    <button type="button" id="closeAlert" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class=" ">
+
+        <!--Logo start-->
+        <div class="d-none d-lg-block">
+            <div class="logo   ">
+                <div>Free Shipping On All Order Over $99.00 USD</div>
+                <div class="logoOfShop">FashionGit</div>
+                <div class="register">
+                    <ul>
+                        <div class="d-flex align-content-center">
+                            <li>
+                                <a href="Registration.html" class=" text-decoration-none   ">
+                                    <button type="button" class=" btn btn-outline-dark">
+                               <i class="fa-regular fa-user pe-2"></i>Sign in/Register  </button>
+                                </a>
+                            </li>
+                            <li class="pt-2"> <i class="fa-regular fa-heart "></i></li>
+                            <li class="pt-2"><a href="view-cart.html"><i class='bx bx-shopping-bag'></i></a></li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <rl></rl>
+        <!-- Logo end -->
+        <!-- Navi Start -->
+        <div class="d-none d-lg-block position-sticky top-0 z-3 nav-border">
+            <div class="navi     ">
+                <div class="navi-list">
+                    <ul class="navi-item">
+                        <li><a href="index.html" class="active">HOME</a></li>
+                        <li><a href="men.html">MEN</a></li>
+                        <li><a href="women.html">WOMEN</a></li>
+                        <li><a href="#">SALE</a></li>
+                        <li><a href="#">TOP SELLERS</a></li>
+                    </ul>
+                </div>
+
+
+
+                <div class="searchBar">
+
+
+                    <div class="searchBox">
+                        <i class=" fa-solid fa-magnifying-glass "></i> <input type="text" placeholder=" Search... "><i class='bx bx-microphone'></i>
+                    </div>
+                    <div class="notification">
+                        <div class="bell"> <i class="fa-regular fa-bell bell position-relative"><span
+                                    class="  position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark">2</span></i>
+                        </div>
+                        <div class="letter"> <i class="fa-regular fa-envelope letter"></i></div>
+
+
+                    </div>
+
+
+
+                </div>
+            </div>
+        </div>
+        <!-- Navi End -->
+        <!-- Navi Start -->
+        <div class="d-flex justify-content-center bg-light position-sticky top-0  z-3  justify-content-md-start justify-content-lg-center border-bottom border-dark d-lg-none py-3   ">
+
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container-fluid">
+                    <a class="navbar-brand logoOfShop" href="#">FashionGit</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="men.html">Men</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="women.html">Women</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="view-cart.html">Cart</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="Our-Story.html">About US</a>
+                            </li>
+                            <!-- <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Dropdown
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Action</a></li>
+                                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                </ul>
+                            </li> -->
+                            <!-- <li class="nav-item">
+                                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                            </li> -->
+                        </ul>
+                        <form class="d-flex" role="search">
+                            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                            <button class="btn btn-outline-success" type="submit">Search</button>
+                        </form>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <!-- Navi Start -->
+
+
+        <!-- Product Detail -->
+        <div>
+            <div class="product-detail w-100     my-5  ">
+                <div class="innerBox d-block d-sm-block d-md-block  d-lg-flex justify-content-center justify-content-evenly ">
+                    <div class="  mx-5 mx-sm-5  ">
+                        <img src="../Image/girl-ntop4.webp" alt="">
+                    </div>
+                    <div class="px-5 ">
+                        <div>
+                            <div class="fw-bold textDetailProduct mb-3 ">Rosefrantz</div>
+                            <div class="fs-3 fw-light textDeailProdName mb-3">Long Sleeve Sweater</div>
+                            <div class="mb-3">Review this product to get up to 200 w points!</div>
+                            <div class="mb-3"> $128.00</div>
+                            <div class="mb-3">
+                                <div class="d-lg-flex ">
+                                    <div class="btn-group d-block d-sm-block d-md-block  me-lg-2  ">
+                                        <button class="btn btn-outline-dark d-flex justify-content-between align-items-center     btn--sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" style="width: 300px;">
+                                            <div id="Acolor">Select Color</div>
+                                            <div id="wcolor">White</div>
+                                            <div id="bcolor">Black</div>
+                                            <div id="gcolor">Grey</div>
+                                        </button>
+                                        <ul class="dropdown-menu" style="width: 300px;">
+                                            <li><a class="dropdown-item" href="#" id="whiteitem">White</a></li>
+                                            <hr class="dropdown-divider">
+                                            <li><a class="dropdown-item" href="#" id="blackitem"> Black</a></li>
+                                            <hr class="dropdown-divider">
+                                            <li><a class="dropdown-item" href="#" id="greyitem"> Grey</a></li>
+
+                                        </ul>
+
+                                    </div>
+                                    <div class="btn-group d-block d-sm-block d-md-block   ">
+                                        <button class="btn btn-outline-dark d-flex justify-content-between align-items-center     btn--sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" style="width: 300px;">
+                                            <div id="Asize"> Select Size</div>
+                                            <div id="xssize">xs</div>
+                                            <div id="smsize">sm</div>
+                                            <div id="msize">m</div>
+                                            <div id="lsize">l</div>
+                                        </button>
+                                        <ul class="dropdown-menu" style="width: 300px;">
+                                            <li><a class="dropdown-item" href="#" id="xsitem"> xs</a></li>
+                                            <hr class="dropdown-divider">
+                                            <li><a class="dropdown-item" href="#" id="smitem"> sm</a></li>
+                                            <hr class="dropdown-divider">
+                                            <li><a class="dropdown-item" href="#" id="mitem">m</a></li>
+                                            <hr class="dropdown-divider">
+                                            <li><a class="dropdown-item" href="#" id="litem">l</a></li>
+
+                                        </ul>
+
+
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="d-block d-sm-block d-lg-flex  align-items-center">
+                                        <div class="">
+                                            <div class="detail-input me-lg-3   ">
+                                                <!-- <input type="number" class="inner-detail-input" style="width: 90px; height: 35px;" value="1"> -->
+                                                <div class="quantity-input   ">
+                                                    <div class=""><input type="number" value="1" class="quantity-field" style="width: 80px; height: 35px;" value="1"></div>
+
+                                                    <div class="up-down d-flex   align-items-center ">
+                                                        <a class="increment-button "><i
+                                                            class='bx bx-chevron-up fs-5'></i></a>
+                                                        <a class="decrement-button "><i
+                                                            class='bx bx-chevron-down fs-5'></i></a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="detail-input addCart-btn ms-lg-2    ">
+                                            <button class="btn btn-dark " id="addCartBtn">ADD TO CART
+                                            </button>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <div class="mt-5"><i class="fa-solid fa-truck-fast"></i>
+                                        <spam class="text-dark">Estimated Delivery</spam>
+                                        <ul class="" style="list-style-type:disc ">
+                                            <li>Standard (5-11 Business Days)</li>
+                                            <li>Estimated Delivery: Aug 16 - Aug 24</li>
+                                        </ul>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Imge Group Start-->
+
+            <section class="itmes my-5   w-100" id="clothingSection">
+                <div class="d-flex justify-content-center my-5 fw-bold fs-2  " style="margin-top: 300px;"> YOU MIGHT ALSO LIKE</div>
+
+                <!--  Item Container -->
+                <div class="Items1-container">
+
+                    <!--  Clothing 1 -->
+                    <div class="box">
+                        <div class="box-img">
+                            <img src="../Image/girl-ntop1.webp" alt="">
+
+                        </div>
+
+                    </div>
+
+                    <!--  Clothing 2  -->
+                    <div class="box">
+                        <div class="box-img">
+                            <img src="../Image/girl-ntop2.webp" alt="">
+
+                        </div>
+
+                    </div>
+
+                    <!-- Clothing 3 -->
+                    <div class="box">
+                        <div class="box-img">
+                            <img src="../Image/girl-ntop3.webp" alt="">
+
+                        </div>
+
+                    </div>
+
+                    <!--  Clothing 4 -->
+                    <div class="box">
+                        <div class="box-img">
+                            <img src="../Image/girl-ntop4.webp" alt="">
+
+                        </div>
+
+                    </div>
+
+                    <!-- Clothing 5 -->
+                    <div class="box">
+                        <div class="box-img">
+                            <img src="../Image/girl-ntop5.webp" alt="">
+
+                        </div>
+
+                    </div>
+
+                    <!-- Clothing 6  -->
+                    <div class="box">
+                        <div class="box-img">
+                            <img src="../Image/girl-ntop6.webp" alt="">
+
+                        </div>
+
+                    </div>
+
+
+
+            </section>
+            <!-- Image Group End -->
+
+            <!-- Footer start   -->
+            <footer class=" container-fluid    bg-black  p-5">
+
+                <div class="d-none d-sm-none d-md-none d-lg-block">
+                    <div>CUSTOMER SERVICE</div>
+                    <div class="footer-text">
+
+
+                        <div>Loyalty Program</div>
+
+
+                        <div>Track Order</div>
+
+
+                        <div>Order & Shipping</div>
+
+
+                        <div>Returns & Exchanges</div>
+
+
+                        <div>FAQ</div>
+
+
+
+
+                    </div>
+                </div>
+
+
+                <div class="d-none d-sm-none d-md-block d-lg-block">
+                    <div>
+                        ABOUT US
+                    </div>
+                    <div class="footer-text">
+                        <a href="Our-Story.html">Our Story</a>
+                    </div>
+
+                </div>
+
+
+                <div>
+                    <div class="mb-3 w-100 d-none d-sm-none d-md-none d-lg-block">
+                        <label for="exampleFormControlInput1" class="form-label"> SIGN UP FOR THE LASTEST NEW!</label>
+                        <input type="email" class="form-control w-100" id="exampleFormControlInput1" placeholder="name@example.com">
+                    </div>
+                    <div class="mb-4 mb-sm-4">
+                        <div class=" ">
+                            CONTACT US
+                        </div>
+                        <div class="footer-icon    ">
+                            <a href=""><i class='bx bx-envelope fs-2'></i></a>
+                            <a href=""><i class='bx bxl-facebook  fs-2'></i></a>
+                            <a href=""><i class='bx bxl-instagram  fs-2'></i> </a>
+                            <a href=""><i class='bx bxl-twitter fs-2'></i></a>
+                        </div>
+                    </div>
+                </div>
+
+
+            </footer>
+            <!-- Footer End  -->
+            </div>
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js " integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm " crossorigin="anonymous ">
+</script>
+<script src="../JS/fashionGit.js "></script>
+<script>
+    //add cart alert
+    addCartAlert();
+
+    closeAlertBox()
+
+
+    // Category
+
+
+    //Alert Box
+    hideSelectColor()
+    showSelectColor()
+    hideSelectSize()
+    showSelectsize()
+        //
+
+    increaseAndDecrease()
+</script>
+
+</html>
